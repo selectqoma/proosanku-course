@@ -63,20 +63,15 @@ img {
 }
 
 .brand {
-  gap: 10px;
   font-weight: 800;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 1;
   text-decoration: none;
-}
-
-.brand-mark {
-  display: grid;
-  width: 38px;
-  height: 38px;
-  place-items: center;
-  background: var(--sage);
-  color: white;
-  border-radius: 8px;
-  font-size: 13px;
+  background: linear-gradient(90deg, var(--sage), var(--accent));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
 }
 
 .nav {
@@ -361,14 +356,19 @@ h3 {
 }
 
 .next-step {
-  padding: 24px;
-  background: var(--ink);
-  color: white;
+  align-self: start;
+  justify-self: start;
+  width: 100%;
+  max-width: 520px;
+  padding: 22px;
+  background: var(--paper);
+  border: 1px solid var(--line);
   border-radius: 8px;
+  box-shadow: var(--shadow);
 }
 
 .next-step p:not(.eyebrow) {
-  color: rgba(255, 255, 255, 0.72);
+  color: var(--muted);
 }
 
 .faq {
